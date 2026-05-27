@@ -1,0 +1,34 @@
+# AI-Rulez Configuration
+# Directory-based configuration with domain scoping
+# Documentation: https://github.com/Goldziher/ai-rulez
+
+# Version (required)
+version = "4.0"
+
+# Project name (required)
+name = "dverse-ai-core"
+
+# Optional description
+description = "AI-powered development governance for dverse-ai-core"
+
+# Presets: built-in tools or custom outputs
+# Built-in presets: claude, cursor, windsurf, copilot, gemini, cline, continue-dev, junie
+presets = ["cursor"]
+
+# Default profile to use when generating
+# default = "full"
+
+# Named profiles (domain combinations)
+# [profiles]
+# full = ["backend", "frontend", "qa"]
+# backend = ["backend"]
+# frontend = ["frontend"]
+
+# Gitignore management
+# gitignore = true
+
+# MCP Servers (optional)
+# [[mcp_servers]]
+# name = "ai-rulez"
+# command = "npx"
+# args = ["-y", "ai-rulez@latest", "mcp"]
