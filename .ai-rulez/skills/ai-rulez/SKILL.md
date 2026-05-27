@@ -1,7 +1,9 @@
 ---
 name: ai-rulez
-description: Use AI-Rulez correctly in user projects, including CLI, MCP, configuration, and generation workflows
 priority: high
+description: "Use AI-Rulez correctly in user projects, including CLI, MCP, configuration, and generation workflows"
+# Content-Hash: blake3:6d418e5a896488f8bf83bdcccbed1b1cd184027a966e75d42e576db479b8b2c3
+# Source-Hash: blake3:2cdc95c92e315333fff4d94a104a347f0dcae697f9254c9c6535dc00bd9da05e
 ---
 
 # AI-Rulez

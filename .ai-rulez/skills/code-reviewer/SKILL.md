@@ -1,7 +1,9 @@
 ---
 name: code-reviewer
-description: Specialized agent for code review and quality assurance
 priority: high
+description: "Specialized agent for code review and quality assurance"
+# Content-Hash: blake3:3b74d31304b7bec3aad78a4db06550c576db69c46a9ecd650b62a6a9708650e5
+# Source-Hash: blake3:2cdc95c92e315333fff4d94a104a347f0dcae697f9254c9c6535dc00bd9da05e
 ---
 
 # Code Reviewer

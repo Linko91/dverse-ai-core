@@ -1,0 +1,23 @@
+{
+  "skill_name": "echarts",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Aggiungi un grafico a barre impilato nel dashboard React con dati dall'API /metrics",
+      "expected_output": "Trova esempio bar-stack, tree-shake imports, init/dispose/resize, setOption con name sulla series, fetch async",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Il grafico ECharts è vuoto dopo il cambio route in Next.js",
+      "expected_output": "Spiega dispose su unmount, re-init, container con dimensioni, ResizeObserver se serve",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Mi serve un candlestick come quello negli esempi ufficiali ECharts 6",
+      "expected_output": "Punta a gallery/editor candlestick, handbook v6 trading charts, option reference per series-candlestick",
+      "files": []
+    }
+  ]
+}
