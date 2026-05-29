@@ -1,0 +1,11 @@
+{
+  "name": "dverse-ai-core/echarts",
+  "version": "1.0.0",
+  "private": true,
+  "summary": "Build and debug Apache ECharts charts (bar, line, pie, geo, custom series) with correct init/setOption, tree-shakable imports, dataset model, events, SSR, and official examples as reference. Use for dashboards, data viz, chart options, theming, dynamic data, Canvas vs SVG, or any mention of echarts, ECharts, or chart configuration.",
+  "skills": {
+    "echarts": {
+      "path": "SKILL.md"
+    }
+  }
+}

@@ -1,3 +1,7 @@
+.agents/
+.cursor/commands/
+.cursor/rules/
+
 # BEGIN ai-rulez (DO NOT EDIT - managed by ai-rulez)
 .agents/skills/ai-rulez/SKILL.md
 .agents/skills/antfu/SKILL.md

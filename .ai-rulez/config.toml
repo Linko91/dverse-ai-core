@@ -25,7 +25,7 @@ presets = ["cursor"]
 # frontend = ["frontend"]
 
 # Gitignore management
-# gitignore = true
+gitignore = true
 
 # MCP Servers (optional)
 # [[mcp_servers]]

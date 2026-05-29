@@ -13,6 +13,12 @@
       "skillPath": "skills/documentation/SKILL.md",
       "computedHash": "9a43f2e8ebb01dbc162ad78d865ff9e20bf20270e0514095c3bf3f1ac43599c6"
     },
+    "email-html-mjml": {
+      "source": "framix-team/skill-email-html-mjml",
+      "sourceType": "github",
+      "skillPath": "email-html-mjml/SKILL.md",
+      "computedHash": "355d308e1d10c8a5ace07f356f01ee605d6350f9af0a056f7fad6d6b44a5bad5"
+    },
     "fastify-best-practices": {
       "source": "mcollina/skills",
       "sourceType": "github",
