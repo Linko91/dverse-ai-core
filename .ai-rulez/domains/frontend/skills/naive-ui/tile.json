@@ -1,0 +1,11 @@
+{
+  "name": "dverse-ai-core/naive-ui",
+  "version": "1.0.0",
+  "private": true,
+  "summary": "Build Vue 3 UIs with Naive UI: NConfigProvider, theme overrides, forms, data-table, message/dialog providers, discrete API, icons (xicons), and official docs. Use for n-button, NDataTable, dark mode, naive-ui, or any Naive UI component — even if the user only says 'add a modal' or 'fix the form validation'.",
+  "skills": {
+    "naive-ui": {
+      "path": "SKILL.md"
+    }
+  }
+}

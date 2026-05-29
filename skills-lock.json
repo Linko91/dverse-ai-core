@@ -181,6 +181,12 @@
       "skillPath": "skills/mongodb-search-and-ai/SKILL.md",
       "computedHash": "91ae39c66b490f9b011505cf0b4bc7b5338b69b7e96f357258b268bf5d68913e"
     },
+    "naive-ui": {
+      "source": "git@gitlab.com:Linko/dverse-ai-core.git",
+      "sourceType": "git",
+      "skillPath": "skills/naive-ui/SKILL.md",
+      "computedHash": "3024f96722388b85321a803d15e3f9aeae36981ea9ea03f1568a6d0087601a07"
+    },
     "node": {
       "source": "mcollina/skills",
       "sourceType": "github",

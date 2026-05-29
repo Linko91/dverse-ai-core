@@ -2,8 +2,33 @@ version: "4.0"
 name: dverse-ai-core
 description: AI-powered development governance for dverse-ai-core
 presets:
-    - cursor
-gitignore: true
+  - cursor
 installed_skills:
-    - name: echarts
-      source: git@gitlab.com:Linko/dverse-ai-core.git
+  - name: naive-ui
+    source: git@gitlab.com:Linko/dverse-ai-core.git
+default: full
+profiles:
+  backend:
+    - backend
+  designer:
+    - designer
+  frontend:
+    - frontend
+  full:
+    - backend
+    - frontend
+builtins:
+  - agent-delegation
+  - ai-governance
+  - cicd
+  - code-quality
+  - default-commands
+  - docker
+  - documentation
+  - git-workflow
+  - observability
+  - security
+  - testing
+  - token-efficiency
+  - vite-plus
+  - typescript
