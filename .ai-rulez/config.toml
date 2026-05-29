@@ -15,17 +15,35 @@ description = "AI-powered development governance for dverse-ai-core"
 # Built-in presets: claude, cursor, windsurf, copilot, gemini, cline, continue-dev, junie
 presets = ["cursor"]
 
+# Universal builtins + stack progetto (vite-plus, typescript)
+builtins = [
+  "agent-delegation",
+  "ai-governance",
+  "cicd",
+  "code-quality",
+  "default-commands",
+  "docker",
+  "documentation",
+  "git-workflow",
+  "observability",
+  "security",
+  "testing",
+  "token-efficiency",
+  "vite-plus",
+  "typescript",
+]
+
 # Default profile to use when generating
-# default = "full"
+default = "full"
 
 # Named profiles (domain combinations)
-# [profiles]
-# full = ["backend", "frontend", "qa"]
-# backend = ["backend"]
-# frontend = ["frontend"]
+[profiles]
+full = ["backend", "frontend"]
+backend = ["backend"]
+frontend = ["frontend"]
 
 # Gitignore management
-gitignore = true
+# gitignore = true
 
 # MCP Servers (optional)
 # [[mcp_servers]]

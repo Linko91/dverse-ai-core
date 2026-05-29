@@ -1,0 +1,9 @@
+version: "4.0"
+name: dverse-ai-core
+description: AI-powered development governance for dverse-ai-core
+presets:
+    - cursor
+gitignore: true
+installed_skills:
+    - name: echarts
+      source: git@gitlab.com:Linko/dverse-ai-core.git
