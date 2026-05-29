@@ -41,6 +41,7 @@ default = "full"
 full = ["backend", "frontend"]
 backend = ["backend"]
 frontend = ["frontend"]
+designer = ["designer"]
 
 # Gitignore management
 # gitignore = true

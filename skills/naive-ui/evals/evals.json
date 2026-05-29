@@ -1,0 +1,23 @@
+{
+  "skill_name": "naive-ui",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Aggiungi dark mode al dashboard Vue 3 con Naive UI che segue il tema del sistema operativo",
+      "expected_output": "NConfigProvider con useOsTheme, darkTheme/lightTheme, theme-overrides opzionali, struttura provider corretta",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Tabella con filtri server-side e paginazione remota usando naive-ui",
+      "expected_output": "NDataTable remote, row-key, on-update:page/filters/sorter, loading, pagination controllata",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "useMessage non funziona nel mio store Pinia",
+      "expected_output": "Spiega NMessageProvider, hook solo sotto provider o createDiscreteApi fuori setup, non entrambi mischiati",
+      "files": []
+    }
+  ]
+}
