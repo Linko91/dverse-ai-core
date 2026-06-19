@@ -42,6 +42,8 @@ full = ["backend", "frontend"]
 backend = ["backend"]
 frontend = ["frontend"]
 designer = ["designer"]
+animator = ["animator"]
+frontend-full = ["frontend", "designer", "animator"]
 
 # Gitignore management
 # gitignore = true
